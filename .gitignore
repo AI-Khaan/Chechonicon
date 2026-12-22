@@ -1,0 +1,31 @@
+# Виртуальное окружение
+.venv/
+venv/
+env/
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# env
+.env
+
+# Распределение / сборка
+dist/
+build/
+*.egg-info/
+
+# Редакторы и IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Система
+.DS_Store
+Thumbs.db
+
+# Логи и временные файлы
+*.log
+*.tmp
